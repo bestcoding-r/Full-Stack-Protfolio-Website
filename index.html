@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M. Ali Raza - Creative Frontend Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Added: small inline CSS to define the active state for CTA buttons -->
+    <style>
+        /* CTA button active/pressed styles */
+        .cta-button {
+            /* ...existing styles in external CSS ... */
+            transition: transform 120ms ease, box-shadow 120ms ease, background-color 120ms ease;
+            outline: none;
+        }
+        /* Visual "pressed" state when active class added or when native :active */
+        .cta-button:active,
+        .cta-button.active {
+            transform: translateY(2px) scale(0.995);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.08) inset;
+            opacity: 0.98;
+        }
+        /* Focus visible for keyboard users */
+        .cta-button:focus {
+            box-shadow: 0 0 0 3px rgba(100, 150, 250, 0.2);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <a href="#" class="logo">M. Ali <span>Raza</span></a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Right-Aligned Human Image -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>M. Ali Raza</span></h1>
+            <p>Creative Full Stack Web Developer with 4 Years of Experience building beautiful, functional, and user-friendly websites from front-end design to back-end development.</p>
+            <a href="#contact" class="cta-button">Get In Touch</a>
+            <div class="social-links">
+                <a href="https://github.com/bestcoding-r" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/best-coding-755097373/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://youtube.com/@bestcoding-r?si=Fr4rlkbfj-ZCxBOM" target="_blank"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="stats-container">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="50" data-suffix="+">0+</div>
+                    <div class="stat-label">Projects</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="4" data-suffix="+">0+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="100" data-suffix="%">0%</div>
+                    <div class="stat-label">Client Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About <span>Me</span></h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Who am I?</h3>
+                <p>I'm a dedicated Full Stack Web Developer with 4 years of experience building dynamic, responsive, and high-performance websites. My journey in web development began during my college years, and since then I’ve continued to expand my expertise across both frontend and backend technologies.</p>
+                <p>On the frontend, I craft seamless user interfaces using HTML, CSS, JavaScript, and modern frameworks like React and Vue.js. On the backend, I develop scalable APIs and server-side logic using Node.js, Express, and MongoDB. I’m passionate about clean, maintainable code and delivering smooth, intuitive user experiences that combine performance with creativity.</p>
+                <p>Beyond coding, I enjoy exploring new technologies, contributing to open-source projects, and continually improving my skills to stay ahead in the ever-evolving web ecosystem. Whether it’s designing a pixel-perfect UI or architecting a robust backend, I take pride in bringing ideas to life through efficient and modern web solutions.</p>
+                <a href="./CV_2025102512025728.pdf" class="cta-button active" aria-pressed="true" download="Muhammad Ali Raza CV" rel="noopener">Download CV</a>
+            </div>
+            <div class="about-image">
+                <div class="profile-card">
+                    <div class="card-front">
+                        <img src="my_image.jpeg" alt="Profile Picture" class="profile-pic">
+                        <h3>M. Ali Raza</h3>
+                        <p>Full Stack Developer</p>
+                    </div>
+                    <div class="card-back">
+                        <p>"I turn ideas into interactive realities with clean code and creative solutions."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-title">My <span>Skills</span></h2>
+        <div class="skills-container">
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-html5"></i>
+                </div>
+                <h3>HTML5</h3>
+                <p>Semantic markup, accessibility, and modern HTML5 features to create structured web content.</p>
+                <div class="skill-progress">
+                    <div class="skill-name">
+                        <span>Expert</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 95%"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-css3-alt"></i>
+                </div>
+                <h3>CSS3</h3>
+                <p>Advanced styling, animations, flexbox, grid, and responsive design principles.</p>
+                <div class="skill-progress">
+                    <div class="skill-name">
+                        <span>Expert</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 90%"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-js"></i>
+                </div>
+                <h3>JavaScript</h3>
+                <p>ES6+, DOM manipulation, async programming, and modern JavaScript patterns.</p>
+                <div class="skill-progress">
+                    <div class="skill-name">
+                        <span>Advanced</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 85%"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-react"></i>
+                </div>
+                <h3>React</h3>
+                <p>Component-based architecture, hooks, context API, and state management.</p>
+                <div class="skill-progress">
+                    <div class="skill-name">
+                        <span>Advanced</span>
+                        <span>88%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 88%"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-node"></i>
+                </div>
+                <h3>Node.js</h3>
+                <p>Building scalable server-side applications with Express, MongoDB, and RESTful APIs.</p>
+                <div class="skill-progress">
+                    <div class="skill-name">
+                        <span>Intermediate</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 75%"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <img src="https://www.svgrepo.com/show/331488/mongodb.svg" alt="MongoDB" width="40" />
+
+                </div>
+                <h3>MongoDB</h3>
+                <p>Designing and managing NoSQL databases, optimizing queries, and integrating data seamlessly with Node.js applications.</p>
+                <div class="skill-progress">
+                    <div class="skill-name">
+                        <span>Intermediate</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 70%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-title">My <span>Projects</span></h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80" alt="3D Portfolio" class="project-image">
+                <div class="project-content">
+                    <h3>3D Portfolio Website</h3>
+                    <p>A modern portfolio website featuring 3D animations and interactive elements using Three.js.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Three.js</span>
+                        <span class="project-tag">GSAP</span>
+                        <span class="project-tag">JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="#"><i class="fab fa-github"></i> Code</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card ">
+                <img src="e-commerce.png" alt="E-commerce" class="project-image">
+                <div class="project-content">
+                    <h3>E-commerce Platform</h3>
+                    <p>A full-featured online store with product filtering, cart functionality, and secure checkout.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">React</span>
+                        <span class="project-tag">Redux</span>
+                        <span class="project-tag">Node.js</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="#"><i class="fab fa-github"></i> Code</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80" alt="Task Manager" class="project-image">
+                <div class="project-content">
+                    <h3>Task Management App</h3>
+                    <p>A productivity application for managing tasks with drag-and-drop functionality and team collaboration.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Vue.js</span>
+                        <span class="project-tag">Firebase</span>
+                        <span class="project-tag">Vuex</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="#"><i class="fab fa-github"></i> Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <h2 class="section-title">Client <span>Testimonials</span></h2>
+        <div class="testimonials-container">
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    "Ali delivered an outstanding website for our company. His attention to detail and creative solutions exceeded our expectations. The project was completed on time and within budget."
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Johnson" class="author-avatar">
+                    <div class="author-info">
+                        <h4>Sarah Johnson</h4>
+                        <p>CEO, TechSolutions Inc.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    "Working with Ali was a pleasure. He transformed our outdated website into a modern, responsive platform that has significantly improved our user engagement and conversion rates."
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Michael Chen" class="author-avatar">
+                    <div class="author-info">
+                        <h4>Michael Chen</h4>
+                        <p>Marketing Director, Global Corp</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    "Ali's technical expertise and creative vision brought our e-commerce platform to life. His ability to understand our business needs and translate them into a functional website was impressive."
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/women/63.jpg" alt="Emma Rodriguez" class="author-avatar">
+                    <div class="author-info">
+                        <h4>Emma Rodriguez</h4>
+                        <p>Founder, Boutique Online</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bestcoding5@gmail.com" target="_blank">bestcoding5@gmail.com
+  <i class="devicon-mongodb-plain colored" style="cursor: pointer;"></i>
+</a>
+
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp" style="color: #25D366;"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Phone</h4>
+                            <a href="https://wa.me/+923284034512" target="_blank">+923284034512</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Location</h4>
+                            <p>Lahore</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" required></textarea>
+                    </div>
+                    <button type="submit" class="cta-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 M. Ali Raza. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.8.0/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.8.0/ScrollTrigger.min.js"></script>
+
+    <script src="script.js"></script>
+    <script>
+/* Animate stat-number counters when visible */
+document.addEventListener('DOMContentLoaded', () => {
+  const counters = document.querySelectorAll('.stat-number[data-target]');
+  if (!counters.length) return;
+
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el = entry.target;
+        if (!el.dataset.animated) {
+          animateCounter(el);
+          el.dataset.animated = 'true';
+        }
+        obs.unobserve(el);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  counters.forEach(c => {
+    // ensure initial display is 0 + suffix
+    const suffix = c.dataset.suffix || '';
+    c.textContent = '0' + suffix;
+    observer.observe(c);
+  });
+
+  function animateCounter(el) {
+    const target = parseInt(el.dataset.target, 10) || 0;
+    const duration = parseInt(el.datasetDuration, 10) || 1500;
+    const suffix = el.dataset.suffix || '';
+    const startTime = performance.now();
+
+    function tick(now) {
+      const elapsed = now - startTime;
+      const progress = Math.min(elapsed / duration, 1);
+      const value = Math.floor(progress * target);
+      el.textContent = value + suffix;
+      if (progress < 1) {
+        requestAnimationFrame(tick);
+      } else {
+        el.textContent = target + suffix;
+        el.classList.add('animate');
+        setTimeout(() => el.classList.remove('animate'), 800);
+      }
+    }
+
+    requestAnimationFrame(tick);
+  }
+});
+</script>
+</body>
+</html>
